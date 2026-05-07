@@ -1,15 +1,13 @@
 # Hi there 👋, I'm Raju Baghel
 
 ## 🚀 About Me
-I am a passionate Computer Science student specializing in Artificial Intelligence at the :contentReference[oaicite:0]{index=0}.  
-I enjoy building innovative projects, learning new technologies, and exploring the world of AI, Cybersecurity, and Full-Stack Development.
-
+I am a passionate Computer Science student specializing in Artificial Intelligence at Central Tribal University of Andhra Pradesh.
+I enjoy building innovative projects, learning new technologies, and exploring AI, Cybersecurity, and Full-Stack Development.
 ---
 
 ## 🎓 Education
 - 🎓 B.Tech in Computer Science (Artificial Intelligence)
-- 🏫 :contentReference[oaicite:1]{index=1}
-
+- 🏫 :Central Tribal University of Andhra Pradesh
 ---
 
 ## 💻 Skills & Technologies
@@ -66,9 +64,9 @@ A Flask + MySQL based attendance management system with pagination and admin con
 ---
 
 ## 📫 Connect With Me
-- GitHub: YourGitHubUsername
-- LinkedIn: YourLinkedInProfile
-- Email: your.email@example.com
+- GitHub: https://github.com/Raju-Beghel/
+- Instagram: https://www.instagram.com/raju_baghel_199?igsh=MTkzbzNkMXdrd3lxeg==
+- Email: work.raju.beghel@gmail.com
 
 ---
 
